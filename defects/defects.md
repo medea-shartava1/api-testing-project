@@ -23,7 +23,7 @@
 | Priority | Medium |
 | Status | New |
 
-**Found in:** [API-BRND-001](test-cases/test-cases.md#api-brnd-001)
+**Found in:** [API-BRND-001](/test-cases/test-cases.md#api-brnd-001)
 
 The list has 34 entries but only 8 distinct brand names; a brand is repeated once per product.
 
@@ -38,7 +38,7 @@ The list has 34 entries but only 8 distinct brand names; a brand is repeated onc
 | Priority | Medium |
 | Status | New |
 
-**Found in:** [API-REG-003](test-cases/test-cases.md#api-reg-003)
+**Found in:** [API-REG-003](/test-cases/test-cases.md#api-reg-003)
 
 Accounts are created with emails such as name&lt;timestamp&gt;, name&lt;timestamp&gt;@, name&lt;timestamp&gt;.com; no email format validation.
 
@@ -53,7 +53,7 @@ Accounts are created with emails such as name&lt;timestamp&gt;, name&lt;timestam
 | Priority | Medium |
 | Status | New |
 
-**Found in:** [API-REG-005](test-cases/test-cases.md#api-reg-005)
+**Found in:** [API-REG-005](/test-cases/test-cases.md#api-reg-005)
 
 Accounts are created with empty mandatory values, including an empty password. An empty email is rejected only with 400 "Email already exists!", not with a validation message.
 
@@ -68,7 +68,7 @@ Accounts are created with empty mandatory values, including an empty password. A
 | Priority | High |
 | Status | New |
 
-**Found in:** [API-ACC-004](test-cases/test-cases.md#api-acc-004)
+**Found in:** [API-ACC-004](/test-cases/test-cases.md#api-acc-004)
 
 GET /api/getUserDetailByEmail returns a user's account details to anyone who knows the email. No password or token is required.
 
@@ -83,7 +83,7 @@ GET /api/getUserDetailByEmail returns a user's account details to anyone who kno
 | Priority | Low |
 | Status | New |
 
-**Found in:** [API-GEN-001](test-cases/test-cases.md#api-gen-001)
+**Found in:** [API-GEN-001](/test-cases/test-cases.md#api-gen-001)
 
 Content-Type is text/html; charset=utf-8 although the body is JSON.
 
@@ -98,7 +98,7 @@ Content-Type is text/html; charset=utf-8 although the body is JSON.
 | Priority | Medium |
 | Status | New |
 
-**Found in:** [API-GEN-003](test-cases/test-cases.md#api-gen-003)
+**Found in:** [API-GEN-003](/test-cases/test-cases.md#api-gen-003)
 
 HTTP requests are answered without a redirect, and no HSTS header is sent.
 
@@ -128,7 +128,7 @@ The HTTP status is 200 while the JSON body carries 400, 404 or 405. Clients and 
 | Priority | Low |
 | Status | New |
 
-**Found in:** [API-SRCH-005](test-cases/test-cases.md#api-srch-005)
+**Found in:** [API-SRCH-005](/test-cases/test-cases.md#api-srch-005)
 
 Behavior for an empty search term is not documented.
 
@@ -143,6 +143,6 @@ Behavior for an empty search term is not documented.
 | Priority | Low |
 | Status | New |
 
-**Found in:** [API-LOG-004](test-cases/test-cases.md#api-log-004), [API-LOG-005](test-cases/05-login.md#api-log-005)
+**Found in:** [API-LOG-004](/test-cases/test-cases.md#api-log-004), [API-LOG-005](/test-cases/test-cases.md#api-log-005)
 
 An empty email or password returns 404 "User not found!" instead of a validation message.
