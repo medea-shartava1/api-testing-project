@@ -26,8 +26,8 @@ The API returns HTTP status 200 even for errors and puts the real code in the JS
 
 | Path | Contents |
 | --- | --- |
-| [test-cases](test-cases/) | Test cases in markdown, excel and csv (importable into TestRail and Xray |
-| [defects](defects/) | Defects and observations in markdown, excel and csv (importable into Jira) |
+| [test-cases](test-cases/) | Test cases in markdown, excel and csv |
+| [defects](defects/) | Defects and observations in markdown, excel and csv |
 
 ## Tools
 
