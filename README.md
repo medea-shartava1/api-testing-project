@@ -6,7 +6,7 @@ A junior QA portfolio project. I manually tested the public practice API of [Aut
 
 Products, brands, search, registration, login and user accounts, plus basic security, header and response time checks.
 
-## Results (December 2026)
+## Results
 
 | Item | Count |
 | --- | --- |
