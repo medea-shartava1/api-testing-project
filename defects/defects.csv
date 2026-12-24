@@ -1,0 +1,10 @@
+Defect ID,Title,Type,Severity,Priority,Found in,Summary,Status
+API-DEF-001,Brands list repeats brand names,Defect,Minor,Medium,API-BRND-001,The list has 34 entries but only 8 distinct brand names; a brand is repeated once per product.,New
+API-DEF-002,Registration accepts invalid email formats,Defect,Minor,Medium,API-REG-003,"Accounts are created with emails such as name<timestamp>, name<timestamp>@, name<timestamp>.com; no email format validation.",New
+API-DEF-003,Registration accepts empty mandatory fields,Defect,Minor,Medium,API-REG-005,"Accounts are created with empty mandatory values, including an empty password. An empty email is rejected only with 400 ""Email already exists!"", not with a validation message.",New
+API-DEF-004,Account details are returned without authentication,Defect,Major,High,API-ACC-004,GET /api/getUserDetailByEmail returns a user's account details to anyone who knows the email. No password or token is required.,New
+API-DEF-005,JSON responses are declared as text/html,Defect,Minor,Low,API-GEN-001,Content-Type is text/html; charset=utf-8 although the body is JSON.,New
+API-DEF-006,API is available over plain HTTP,Defect,Minor,Medium,API-GEN-003,"HTTP requests are answered without a redirect, and no HSTS header is sent.",New
+API-OBS-001,Errors are returned with HTTP status 200,Observation,N/A,Medium,Negative cases with a 4xx responseCode,"The HTTP status is 200 while the JSON body carries 400, 404 or 405. Clients and monitoring tools that read only the HTTP status treat these errors as success.",New
+API-OBS-002,Empty search returns all products,Observation,N/A,Low,API-SRCH-005,Behavior for an empty search term is not documented.,New
+API-OBS-003,Empty login values are treated as unknown user,Observation,N/A,Low,API-LOG-004; API-LOG-005,"An empty email or password returns 404 ""User not found!"" instead of a validation message.",New
